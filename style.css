@@ -107,6 +107,18 @@ section {
   text-decoration: none;
 }
 
+/* The link to the App Store, as the app's own primary button: the accent with its text color. */
+.store {
+  display: inline-block;
+  margin: 0.5rem 0 0.25rem;
+  padding: 0.8rem 1.5rem;
+  border-radius: 14px;
+  background: #52E584;
+  color: #06200F;
+  font-weight: 700;
+  text-decoration: none;
+}
+
 footer {
   margin-top: 2rem;
   color: #8FA8A0;
